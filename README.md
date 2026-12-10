@@ -3,7 +3,7 @@
 
 ### 👩‍💻 &nbsp;About Me
 
-Currently, I work as a Back End (Python) Developer at a client company, where I am responsible for creating REST APIs that support multi-platform applications using the Flask framework. I am passionate about exploring new technologies and am always eager to deepen my knowledge in Data Science and Big Data. With a strong interest in technological advancements, I continuously seek opportunities to enhance my skills and apply the latest knowledge to my projects.
+I am a Back-End (Python) Developer with 4 years of professional experience in developing and maintaining RESTful APIs to support multi-platform applications using the Flask framework. I have a strong passion for exploring new technologies and continuously expanding my technical expertise, particularly in Data Science and Big Data. With a commitment to continuous learning and professional growth, I strive to enhance my skills, adopt emerging technologies, and deliver efficient, scalable, and reliable solutions to support business needs.
 
 
 ### 🛠 &nbsp;Tech Stack
